@@ -4,8 +4,8 @@
     <meta name="google-site-verification" content="gRxLiGg81YZ4idEHbsqBPUBHWXktCHaTIO26spyXUCo" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swasthya Health | Unified Health & Wellness App</title>
-    <meta name="description" content="Upload PDF lab reports to track Hemoglobin, TSH & Cholesterol, forecast health trends with AI, sync Health Connect vitals, and manage up to 5 family profiles." />
+    <title>Swasthya Health | AI Lab Report Analyzer & Family Health App</title>
+    <meta name="description" content="Upload PDF lab reports to track Hemoglobin, TSH & Cholesterol, forecast health trends with AI, sync Health Connect vitals, and manage up to 5 family profiles in English & Hindi." />
     <link rel="canonical" href="https://swasthyahealthapp.com/" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23059669'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='56' font-family='sans-serif' font-weight='bold'>S</text></svg>" />
 
@@ -13,7 +13,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://swasthyahealthapp.com/" />
     <meta property="og:title" content="Swasthya Health | AI Lab Report Analyzer & Family Health App" />
-    <meta property="og:description" content="Unify PDF lab reports, AI biomarker forecasting, Android Health Connect steps & sleep, medication tracking, and family medical records in one private dashboard." />
+    <meta property="og:description" content="Unify PDF lab reports, AI biomarker forecasting, Android Health Connect steps & sleep, medication tracking, and family medical records in English & Hindi." />
     <meta property="og:image" content="https://swasthyahealthapp.com/screenshot.png" />
 
     <!-- Twitter Card -->
@@ -28,21 +28,21 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-  "@type": "SoftwareApplication",
-  "name": "Swasthya Health",
-  "softwareVersion": "2.5",
-  "inLanguage": ["en", "hi"],
-  "operatingSystem": "Android 8.0+",
-  "applicationCategory": "HealthApplication",
-  "url": "https://swasthyahealthapp.com/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth",
-  "description": "Bilingual (English & Hindi) personal and family health app for automated PDF lab report parsing, 3-month AI biomarker forecasting, Quick Status logging, Android Health Connect syncing, optical heart rate monitoring, and medication tracking.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "INR"
-  }
-},
+          "@type": "SoftwareApplication",
+          "name": "Swasthya Health",
+          "softwareVersion": "2.5",
+          "inLanguage": ["en", "hi"],
+          "operatingSystem": "Android 8.0+",
+          "applicationCategory": "HealthApplication",
+          "url": "https://swasthyahealthapp.com/",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth",
+          "description": "Bilingual (English & Hindi) personal and family health app for automated PDF lab report parsing, 3-month AI biomarker forecasting, Quick Status logging, Android Health Connect syncing, optical heart rate monitoring, and medication tracking.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+          }
+        },
         {
           "@type": "FAQPage",
           "mainEntity": [
@@ -60,6 +60,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Yes. Swasthya Health supports up to 5 separate family health and medical profiles under a single account, keeping each member's lab reports, vitals, and medications organized."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Swasthya Health support Hindi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Swasthya Health includes instant English and Hindi language switching so both you and your parents can view vitals, medications, and lab trends comfortably."
               }
             },
             {
@@ -84,8 +92,10 @@
     }
     </script>
 
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -113,7 +123,9 @@
     <!-- Navigation -->
     <nav class="container mx-auto px-6 py-6 flex flex-wrap justify-between items-center gap-4">
         <a href="/" class="text-2xl font-bold tracking-tight">Swasthya Health<span class="text-primary">.</span></a>
-        <div class="flex space-x-6 text-sm font-medium text-gray-300">
+        <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-gray-300">
+            <a href="lab-report-analyzer.html" class="hover:text-white transition">Lab Analyzer</a>
+            <a href="family-health-records.html" class="hover:text-white transition">Family Tracker</a>
             <a href="#features" class="hover:text-white transition">Features</a>
             <a href="#faq" class="hover:text-white transition">FAQ</a>
             <a href="privacy.html" class="hover:text-white transition">Privacy</a>
@@ -157,33 +169,33 @@
             <div class="flex-1 flex justify-center relative">
                 <div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full w-3/4 h-3/4 mx-auto top-1/2 -translate-y-1/2"></div>
                 <div class="relative z-10 rounded-[2.5rem] shadow-2xl overflow-hidden border-[6px] border-slate-800 max-w-[280px] w-full hover:scale-[1.02] transition-transform duration-500 bg-white">
-                    <img src="screenshot.png" alt="Swasthya Health Android App Dashboard showing vitals and biomarkers" width="280" height="606" class="w-full h-auto block">
+                    <img src="screenshot.png" alt="Swasthya Health Android App Dashboard showing vitals and biomarkers" width="280" height="606" fetchpriority="high" class="w-full h-auto block">
                 </div>
             </div>
         </section>
 
         <!-- v2.5 Highlights Banner -->
-<section class="container mx-auto px-6 pb-16">
-    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="bg-slate-900/80 border border-emerald-500/30 rounded-2xl p-6 flex items-start gap-4">
-            <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-xl font-bold shrink-0" aria-hidden="true">अ/A</div>
-            <div class="space-y-1">
-                <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Bilingual Support</span>
-                <h2 class="text-lg font-semibold text-white">Instant English & Hindi Toggle</h2>
-                <p class="text-sm text-gray-400 leading-relaxed">Switch the entire dashboard between English and Hindi in one tap—making it easy to manage health records alongside parents and elders.</p>
-            </div>
-        </div>
+        <section class="container mx-auto px-6 pb-16">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-900/80 border border-emerald-500/30 rounded-2xl p-6 flex items-start gap-4">
+                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-xl font-bold shrink-0" aria-hidden="true">अ/A</div>
+                    <div class="space-y-1">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Bilingual Support</span>
+                        <h2 class="text-lg font-semibold text-white">Instant English & Hindi Toggle</h2>
+                        <p class="text-sm text-gray-400 leading-relaxed">Switch the entire dashboard between English and Hindi in one tap—making it easy to manage health records alongside parents and elders.</p>
+                    </div>
+                </div>
 
-        <div class="bg-slate-900/80 border border-emerald-500/30 rounded-2xl p-6 flex items-start gap-4">
-            <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-xl shrink-0" aria-hidden="true">⚡</div>
-            <div class="space-y-1">
-                <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">New in v2.5</span>
-                <h2 class="text-lg font-semibold text-white">1-Tap Quick Status Logging</h2>
-                <p class="text-sm text-gray-400 leading-relaxed">Log your daily check-in (Active, Hydration, or Stable) in seconds from the Quick Status Menu to pair daily lifestyle context with your vitals.</p>
+                <div class="bg-slate-900/80 border border-emerald-500/30 rounded-2xl p-6 flex items-start gap-4">
+                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-xl shrink-0" aria-hidden="true">⚡</div>
+                    <div class="space-y-1">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">New in v2.5</span>
+                        <h2 class="text-lg font-semibold text-white">1-Tap Quick Status Logging</h2>
+                        <p class="text-sm text-gray-400 leading-relaxed">Log your daily check-in (Active, Hydration, or Stable) in seconds from the Quick Status Menu to pair daily lifestyle context with your vitals.</p>
+                    </div>
+                </div>
             </div>
-        </div>
-    </div>
-</section>
+        </section>
 
         <!-- Features Section -->
         <section id="features" class="bg-slate-900 border-y border-slate-800 py-24">
@@ -210,6 +222,7 @@
                         <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">📄</div>
                         <h3 class="text-xl font-semibold">Automated Report Parsing</h3>
                         <p class="text-gray-400 leading-relaxed">Upload PDF lab reports to instantly extract and graph key biomarkers like Hemoglobin, TSH, and Cholesterol without manual typing.</p>
+                        <a href="lab-report-analyzer.html" class="inline-block text-sm font-medium text-emerald-400 hover:text-emerald-300 transition">Explore PDF Lab Analyzer →</a>
                     </div>
 
                     <div class="space-y-4">
@@ -222,6 +235,7 @@
                         <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">👨‍👩‍👧‍👦</div>
                         <h3 class="text-xl font-semibold">Family Management</h3>
                         <p class="text-gray-400 leading-relaxed">Care for your loved ones. Create and manage up to 5 separate health and medical profiles for your parents or children under a single account.</p>
+                        <a href="family-health-records.html" class="inline-block text-sm font-medium text-emerald-400 hover:text-emerald-300 transition">Explore Family Health Tracker →</a>
                     </div>
 
                     <div class="space-y-4">
@@ -264,6 +278,10 @@
                     <p class="text-gray-400 leading-relaxed">Yes. You can create and manage up to 5 separate family health and medical profiles under a single account, keeping everyone's lab reports, vitals, and medications organized.</p>
                 </div>
                 <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold text-white">Does Swasthya Health support Hindi?</h3>
+                    <p class="text-gray-400 leading-relaxed">Yes. Swasthya Health includes instant English and Hindi language switching so both you and your parents can view vitals, medications, and lab trends comfortably.</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
                     <h3 class="text-lg font-semibold text-white">Do I need a smartwatch to track heart rate and daily activity?</h3>
                     <p class="text-gray-400 leading-relaxed">No. Swasthya Health reads daily steps and sleep cycles via Android Health Connect and measures resting heart rate directly through your phone's rear camera.</p>
                 </div>
@@ -282,7 +300,9 @@
         </p>
         <div class="flex flex-col md:flex-row justify-between items-center gap-6">
             <p>© 2026 Swasthya Health. All rights reserved.</p>
-            <div class="flex space-x-6">
+            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+                <a href="lab-report-analyzer.html" class="hover:text-white transition">Lab Report Analyzer</a>
+                <a href="family-health-records.html" class="hover:text-white transition">Family Health Tracker</a>
                 <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
                 <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
                 <a href="mailto:swasth.support@gmail.com" class="hover:text-white transition">Contact Us</a>
