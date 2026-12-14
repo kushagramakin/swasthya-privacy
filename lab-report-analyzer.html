@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI PDF Lab Report Analyzer App for Android | Swasthya Health</title>
+    <meta name="description" content="Upload blood test PDF reports to automatically extract Hemoglobin, TSH, Lipid Profile & HbA1c, visualize multi-month trends, and view 3-month AI biomarker forecasts." />
+    <link rel="canonical" href="https://swasthyahealthapp.com/lab-report-analyzer.html" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23059669'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='56' font-family='sans-serif' font-weight='bold'>S</text></svg>" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://swasthyahealthapp.com/lab-report-analyzer.html" />
+    <meta property="og:title" content="AI PDF Lab Report Analyzer App for Android | Swasthya Health" />
+    <meta property="og:description" content="Stop digging through WhatsApp PDFs. Extract Hemoglobin, TSH, and Cholesterol from blood test reports into clean trend graphs in seconds." />
+    <meta property="og:image" content="https://swasthyahealthapp.com/screenshot.png" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which blood test PDF reports work with Swasthya Health?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Swasthya Health parses standard digital pathology PDFs from major diagnostic labs across India, extracting common panels including CBC (Hemoglobin), Thyroid Profile (TSH), Lipid Profile (Cholesterol), and blood sugar markers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why track lab biomarkers as a trend instead of a single report?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single lab value only shows a snapshot. Plotting results across 6 to 12 months highlights gradual shifts in markers like TSH, Hemoglobin, or Cholesterol so you can have more informed discussions with your doctor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does 3-month AI health forecasting work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Using your historical extracted biomarkers and lifestyle telemetry, Swasthya Health plots an indicative 3-month trajectory line to help you visualize where key wellness metrics are heading."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my uploaded PDF medical reports shared with third parties?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Uploaded PDFs are encrypted in transit, processed securely solely to populate your personal dashboard, stored under your authenticated Firebase account, and never sold or shared with advertisers."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: { primary: '#059669', dark: '#0f172a' }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #10b981, #059669);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-dark text-white selection:bg-primary selection:text-white">
+
+    <nav class="container mx-auto px-6 py-6 border-b border-slate-800 flex flex-wrap justify-between items-center gap-4">
+        <a href="/" class="text-xl font-bold tracking-tight">Swasthya Health<span class="text-primary">.</span></a>
+        <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-gray-300">
+            <a href="/" class="hover:text-white transition">Home</a>
+            <a href="family-health-records.html" class="hover:text-white transition">Family Tracker</a>
+            <a href="privacy.html" class="hover:text-white transition">Privacy</a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-6 py-16 max-w-4xl space-y-20">
+        <!-- Hero -->
+        <section class="space-y-6 text-center md:text-left">
+            <span class="inline-block text-xs font-semibold uppercase tracking-widest text-emerald-400 bg-primary/10 border border-emerald-500/30 px-3 py-1 rounded-full">Automated Pathology Parsing</span>
+            <h1 class="text-4xl md:text-5xl font-bold leading-tight tracking-tight">
+                AI PDF Lab Report Analyzer <span class="gradient-text">for Android</span>
+            </h1>
+            <p class="text-lg text-gray-400 leading-relaxed max-w-2xl">
+                Stop scrolling through WhatsApp forwards and email attachments before a doctor visit. Upload your blood test PDFs to Swasthya Health to extract key biomarkers automatically, graph multi-month trends, and view 3-month AI wellness forecasts.
+            </p>
+            <div class="pt-2">
+                <a href="https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-[1.02] transition-transform">
+                    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Download Swasthya Health PDF Lab Analyzer on Google Play" width="215" height="83" class="h-16 w-auto">
+                </a>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="space-y-8">
+            <h2 class="text-2xl md:text-3xl font-bold">From Static Lab PDF to Actionable Trend Graph in 3 Steps</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-3">
+                    <span class="text-emerald-400 font-bold text-sm">STEP 01</span>
+                    <h3 class="text-lg font-semibold">Upload Any Standard PDF</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Select digital pathology reports downloaded from your diagnostic lab or saved on your Android phone—no manual typing required.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-3">
+                    <span class="text-emerald-400 font-bold text-sm">STEP 02</span>
+                    <h3 class="text-lg font-semibold">Instant Biomarker Extraction</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Our AI parser identifies test dates, units, and values for core markers like Hemoglobin (CBC), TSH, and Lipid Profile panels.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-3">
+                    <span class="text-emerald-400 font-bold text-sm">STEP 03</span>
+                    <h3 class="text-lg font-semibold">Track Trends & Forecasts</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Compare results against age-stratified standard clinical baselines (aligned with WHO and ICMR reference frameworks) and view 3-month predictive trend lines.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biomarkers Tracked -->
+        <section class="bg-slate-900/70 border border-slate-800 rounded-2xl p-8 space-y-6">
+            <h2 class="text-2xl font-bold">Key Biomarkers You Can Organize & Graph</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-gray-300">
+                <div class="p-4 bg-dark/60 rounded-xl border border-slate-800">
+                    <strong class="text-white block mb-1">Complete Blood Count (CBC)</strong>
+                    Track Hemoglobin, RBC, WBC, and Platelet counts over routine checkups.
+                </div>
+                <div class="p-4 bg-dark/60 rounded-xl border border-slate-800">
+                    <strong class="text-white block mb-1">Thyroid Profile</strong>
+                    Monitor TSH, T3, and T4 shifts across quarterly lab visits.
+                </div>
+                <div class="p-4 bg-dark/60 rounded-xl border border-slate-800">
+                    <strong class="text-white block mb-1">Lipid Profile</strong>
+                    Visualize Total Cholesterol, LDL, HDL, and Triglyceride trajectories.
+                </div>
+                <div class="p-4 bg-dark/60 rounded-xl border border-slate-800">
+                    <strong class="text-white block mb-1">Metabolic & Routine Panels</strong>
+                    Pair fasting glucose, HbA1c, and vitamin levels alongside daily steps and sleep from Health Connect.
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="space-y-6">
+            <h2 class="text-2xl md:text-3xl font-bold">Lab Report Analyzer FAQ</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold">Which blood test PDF reports work with Swasthya Health?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Swasthya Health parses standard digital pathology PDFs from major diagnostic labs across India, extracting common panels including CBC (Hemoglobin), Thyroid Profile (TSH), Lipid Profile (Cholesterol), and blood sugar markers.</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold">Why track lab biomarkers as a trend instead of a single report?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">A single lab value only shows a snapshot. Plotting results across 6 to 12 months highlights gradual shifts in markers like TSH, Hemoglobin, or Cholesterol so you can have more informed discussions with your doctor.</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold">How does 3-month AI health forecasting work?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Using your historical extracted biomarkers and lifestyle telemetry, Swasthya Health plots an indicative 3-month trajectory line to help you visualize where key wellness metrics are heading.</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold">Are my uploaded PDF medical reports shared with third parties?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">No. Uploaded PDFs are encrypted in transit, processed securely solely to populate your personal dashboard, stored under your authenticated Firebase account, and never sold or shared with advertisers.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container mx-auto px-6 py-12 border-t border-slate-800 text-sm text-gray-500 space-y-6">
+        <p class="text-xs text-gray-500 leading-relaxed max-w-4xl">
+            <strong class="text-gray-400">Medical Disclaimer:</strong> Swasthya Health is an automated lab report organizer and wellness tracker. Extracted values and trend lines are for informational tracking only and do not constitute medical diagnosis or clinical advice. Reference ranges vary by pathology lab; always review reports with a qualified physician.
+        </p>
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+            <p>© 2026 Swasthya Health. All rights reserved.</p>
+            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+                <a href="/" class="hover:text-white transition">Home</a>
+                <a href="family-health-records.html" class="hover:text-white transition">Family Health Tracker</a>
+                <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
