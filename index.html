@@ -4,7 +4,84 @@
     <meta name="google-site-verification" content="gRxLiGg81YZ4idEHbsqBPUBHWXktCHaTIO26spyXUCo" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swasthya Health | Unified Health & Wellness</title>
+    <title>Swasthya Health | Unified Health & Wellness App</title>
+    <meta name="description" content="Upload PDF lab reports to track Hemoglobin, TSH & Cholesterol, forecast health trends with AI, sync Health Connect vitals, and manage up to 5 family profiles." />
+    <link rel="canonical" href="https://swasthyahealthapp.com/" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23059669'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='56' font-family='sans-serif' font-weight='bold'>S</text></svg>" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://swasthyahealthapp.com/" />
+    <meta property="og:title" content="Swasthya Health | AI Lab Report Analyzer & Family Health App" />
+    <meta property="og:description" content="Unify PDF lab reports, AI biomarker forecasting, Android Health Connect steps & sleep, medication tracking, and family medical records in one private dashboard." />
+    <meta property="og:image" content="https://swasthyahealthapp.com/screenshot.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Swasthya Health | AI Lab Report Analyzer & Family Health App" />
+    <meta name="twitter:description" content="Unify PDF lab reports, AI biomarker forecasting, Android Health Connect sync, and up to 5 family health profiles." />
+    <meta name="twitter:image" content="https://swasthyahealthapp.com/screenshot.png" />
+
+    <!-- Structured Data for Google & AI Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Swasthya Health",
+          "operatingSystem": "Android 9.0+",
+          "applicationCategory": "HealthApplication",
+          "url": "https://swasthyahealthapp.com/",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth",
+          "description": "Personal and family health dashboard for automated PDF lab report parsing, 3-month AI biomarker forecasting, Android Health Connect syncing, optical heart rate monitoring, and medication tracking.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How does Swasthya Health read PDF lab reports?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Upload any standard pathology PDF report and Swasthya Health automatically extracts and graphs key biomarkers such as Hemoglobin, TSH, and Cholesterol without manual data entry."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I manage health records for my parents and children?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Swasthya Health supports up to 5 separate family health and medical profiles under a single account, keeping each member's lab reports, vitals, and medications organized."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a smartwatch to track heart rate and daily activity?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Swasthya Health syncs steps and sleep via Android Health Connect and measures resting heart rate directly through your phone's rear camera using optical signal processing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is my medical data private and deletable?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All data is encrypted in transit, stored securely under your authenticated Firebase account, never sold to third parties, and supports full permanent account and data deletion."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <script>
@@ -13,8 +90,8 @@
                 extend: {
                     fontFamily: { sans: ['Inter', 'sans-serif'] },
                     colors: {
-                        primary: '#059669', 
-                        dark: '#0f172a', 
+                        primary: '#059669',
+                        dark: '#0f172a',
                     }
                 }
             }
@@ -32,138 +109,154 @@
 <body class="bg-dark text-white selection:bg-primary selection:text-white">
 
     <!-- Navigation -->
-    <nav class="container mx-auto px-6 py-6 flex justify-between items-center">
-        <div class="text-2xl font-bold tracking-tight">Swasthya Health<span class="text-primary">.</span></div>
-        <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+    <nav class="container mx-auto px-6 py-6 flex flex-wrap justify-between items-center gap-4">
+        <a href="/" class="text-2xl font-bold tracking-tight">Swasthya Health<span class="text-primary">.</span></a>
+        <div class="flex space-x-6 text-sm font-medium text-gray-300">
             <a href="#features" class="hover:text-white transition">Features</a>
+            <a href="#faq" class="hover:text-white transition">FAQ</a>
             <a href="privacy.html" class="hover:text-white transition">Privacy</a>
             <a href="mailto:swasth.support@gmail.com" class="hover:text-white transition">Support</a>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="container mx-auto px-6 py-16 md:py-32 flex flex-col-reverse md:flex-row items-center gap-12">
-        
-        <!-- Left Content -->
-        <div class="flex-1 space-y-8 text-center md:text-left">
-            <h1 class="text-5xl md:text-7xl font-bold leading-tight tracking-tight">
-                Your body's data, <br>
-                <span class="gradient-text">beautifully unified.</span>
-            </h1>
-            <p class="text-lg md:text-xl text-gray-400 max-w-lg mx-auto md:mx-0 leading-relaxed">
-                Empower your wellness with AI-driven health forecasting and effortless activity syncing. Swasthya unites your complete medical history, daily vitals, and lifestyle habits into one intelligent, intuitive dashboard.
-            </p>
-            
-            <!-- Download / QR Section -->
-            <div class="flex flex-col sm:flex-row items-center gap-6 pt-4 justify-center md:justify-start">
-                <!-- Clickable Google Play Badge -->
-                <a href="https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth" target="_blank" rel="noopener noreferrer" class="hover:scale-[1.02] transition-transform active:scale-95 shrink-0">
-                    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="h-16 w-auto">
-                </a>
-                
-                <!-- Hidden on very small screens, visible on larger ones -->
-                <div class="hidden sm:block h-12 w-px bg-slate-700/50"></div>
+    <main>
+        <!-- Hero Section -->
+        <section class="container mx-auto px-6 py-16 md:py-28 flex flex-col-reverse md:flex-row items-center gap-12">
+            <div class="flex-1 space-y-8 text-center md:text-left">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight tracking-tight">
+                    Your body's data, <br>
+                    <span class="gradient-text">beautifully unified.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 max-w-lg mx-auto md:mx-0 leading-relaxed">
+                    Empower your wellness with automated PDF lab report parsing, AI-driven health forecasting, and effortless Health Connect syncing. Swasthya unites your family's medical history, daily vitals, and lifestyle habits in one private Android dashboard.
+                </p>
 
-                <!-- QR Code Block -->
-                <div class="flex items-center gap-4">
-                    <div class="bg-white p-1.5 rounded-xl shadow-lg flex-shrink-0">
-                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth" alt="Scan to Download" class="w-14 h-14 rounded-md">
-                    </div>
-                    <div class="space-y-0.5 text-left">
-                        <p class="text-xs font-bold text-gray-300 uppercase tracking-widest">Or Scan QR</p>
-                        <p class="text-[10px] text-gray-500 font-medium">Android 9.0+</p>
+                <!-- Download / QR Section -->
+                <div class="flex flex-col sm:flex-row items-center gap-6 pt-4 justify-center md:justify-start">
+                    <a href="https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth" target="_blank" rel="noopener noreferrer" class="hover:scale-[1.02] transition-transform active:scale-95 shrink-0">
+                        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Swasthya Health on Google Play" width="215" height="83" class="h-16 w-auto">
+                    </a>
+
+                    <div class="hidden sm:block h-12 w-px bg-slate-700/50"></div>
+
+                    <div class="flex items-center gap-4">
+                        <div class="bg-white p-1.5 rounded-xl shadow-lg flex-shrink-0">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth" alt="QR Code to download Swasthya Health on Android" width="56" height="56" loading="lazy" class="w-14 h-14 rounded-md">
+                        </div>
+                        <div class="space-y-0.5 text-left">
+                            <p class="text-xs font-bold text-gray-300 uppercase tracking-widest">Or Scan QR</p>
+                            <p class="text-[10px] text-gray-500 font-medium">Android 9.0+</p>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- Right Content (App Mockup) -->
-        <div class="flex-1 flex justify-center relative">
-            <div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full w-3/4 h-3/4 mx-auto top-1/2 -translate-y-1/2"></div>
-            
-            <div class="relative z-10 rounded-[2.5rem] shadow-2xl overflow-hidden border-[6px] border-slate-800 max-w-[280px] w-full hover:scale-[1.02] transition-transform duration-500 bg-white">
-                <img src="screenshot.png" alt="Swasthya App Dashboard" class="w-full h-auto block">
+            <!-- Right Content (App Mockup) -->
+            <div class="flex-1 flex justify-center relative">
+                <div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full w-3/4 h-3/4 mx-auto top-1/2 -translate-y-1/2"></div>
+                <div class="relative z-10 rounded-[2.5rem] shadow-2xl overflow-hidden border-[6px] border-slate-800 max-w-[280px] w-full hover:scale-[1.02] transition-transform duration-500 bg-white">
+                    <img src="screenshot.png" alt="Swasthya Health Android App Dashboard showing vitals and biomarkers" width="280" height="606" class="w-full h-auto block">
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Features Section -->
-    <section id="features" class="bg-slate-900 border-y border-slate-800 py-24">
-        <div class="container mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-6xl mx-auto">
-                
-                <!-- Dynamic Health Dashboard -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">📊</div>
-                    <h3 class="text-xl font-semibold">Dynamic Health Dashboard</h3>
-                    <p class="text-gray-400 leading-relaxed">Visualize your extracted vitals and instantly track your overall health percentile against age-stratified standard clinical baselines.</p>
+        <!-- Features Section -->
+        <section id="features" class="bg-slate-900 border-y border-slate-800 py-24">
+            <div class="container mx-auto px-6">
+                <div class="max-w-2xl mx-auto text-center mb-16 space-y-4">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Complete Personal & Family Health Tracking</h2>
+                    <p class="text-gray-400">Everything you need to organize lab reports, monitor vitals, and stay ahead of health trends.</p>
                 </div>
 
-                <!-- AI Health Forecasting -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">📈</div>
-                    <h3 class="text-xl font-semibold">AI Health Forecasting</h3>
-                    <p class="text-gray-400 leading-relaxed">Stop just tracking the past. Our machine-learning engine projects intelligent, 3-month predictive trend lines for your key clinical biomarkers.</p>
-                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-6xl mx-auto">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">📊</div>
+                        <h3 class="text-xl font-semibold">Dynamic Health Dashboard</h3>
+                        <p class="text-gray-400 leading-relaxed">Visualize your extracted vitals and instantly track your overall health percentile against age-stratified standard clinical baselines.</p>
+                    </div>
 
-                <!-- Automated Report Parsing -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">📄</div>
-                    <h3 class="text-xl font-semibold">Automated Report Parsing</h3>
-                    <p class="text-gray-400 leading-relaxed">Upload PDF lab reports to instantly extract and graph key biomarkers like Hemoglobin, TSH, and Cholesterol without manual typing.</p>
-                </div>
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">📈</div>
+                        <h3 class="text-xl font-semibold">AI Health Forecasting</h3>
+                        <p class="text-gray-400 leading-relaxed">Stop just tracking the past. Our machine-learning engine projects intelligent, 3-month predictive trend lines for your key clinical biomarkers.</p>
+                    </div>
 
-                <!-- Activity & Sleep Sync -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">🌙</div>
-                    <h3 class="text-xl font-semibold">Activity & Sleep Sync</h3>
-                    <p class="text-gray-400 leading-relaxed">Zero manual entry. We securely read your daily steps and sleep cycles directly through Android Health Connect.</p>
-                </div>
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">📄</div>
+                        <h3 class="text-xl font-semibold">Automated Report Parsing</h3>
+                        <p class="text-gray-400 leading-relaxed">Upload PDF lab reports to instantly extract and graph key biomarkers like Hemoglobin, TSH, and Cholesterol without manual typing.</p>
+                    </div>
 
-                <!-- Family Management -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">👨‍👩‍👧‍👦</div>
-                    <h3 class="text-xl font-semibold">Family Management</h3>
-                    <p class="text-gray-400 leading-relaxed">Care for your loved ones. Create and manage up to 5 separate health and medical profiles for your parents or children under a single account.</p>
-                </div>
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">🌙</div>
+                        <h3 class="text-xl font-semibold">Activity & Sleep Sync</h3>
+                        <p class="text-gray-400 leading-relaxed">Zero manual entry. We securely read your daily steps and sleep cycles directly through Android Health Connect.</p>
+                    </div>
 
-                <!-- Medication Tracker -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">💊</div>
-                    <h3 class="text-xl font-semibold">Medication Tracker</h3>
-                    <p class="text-gray-400 leading-relaxed">Never miss a dose. Log your daily prescriptions and supplements to easily track your morning, afternoon, and evening intake.</p>
-                </div>
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">👨‍👩‍👧‍👦</div>
+                        <h3 class="text-xl font-semibold">Family Management</h3>
+                        <p class="text-gray-400 leading-relaxed">Care for your loved ones. Create and manage up to 5 separate health and medical profiles for your parents or children under a single account.</p>
+                    </div>
 
-                <!-- Optical Heart Rate -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">📸</div>
-                    <h3 class="text-xl font-semibold">Optical Heart Rate</h3>
-                    <p class="text-gray-400 leading-relaxed">No smartwatch needed. Measure your resting heart rate instantly using advanced optical signal processing via your phone's rear camera.</p>
-                </div>
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">💊</div>
+                        <h3 class="text-xl font-semibold">Medication Tracker</h3>
+                        <p class="text-gray-400 leading-relaxed">Never miss a dose. Log your daily prescriptions and supplements to easily track your morning, afternoon, and evening intake.</p>
+                    </div>
 
-                <!-- Emergency Medical ID -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">🚨</div>
-                    <h3 class="text-xl font-semibold">Emergency Medical ID</h3>
-                    <p class="text-gray-400 leading-relaxed">Safety first. Securely store your blood type, severe allergies, chronic conditions, and a 1-tap emergency contact for first responders.</p>
-                </div>
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">📸</div>
+                        <h3 class="text-xl font-semibold">Optical Heart Rate</h3>
+                        <p class="text-gray-400 leading-relaxed">No smartwatch needed. Measure your resting heart rate instantly using advanced optical signal processing via your phone's rear camera.</p>
+                    </div>
 
-                <!-- Privacy First -->
-                <div class="space-y-4">
-                    <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl">🔒</div>
-                    <h3 class="text-xl font-semibold">Privacy First</h3>
-                    <p class="text-gray-400 leading-relaxed">Your health data never leaves your control. Securely authenticated via Firebase with instant, 1-click permanent data deletion.</p>
-                </div>
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">🚨</div>
+                        <h3 class="text-xl font-semibold">Emergency Medical ID</h3>
+                        <p class="text-gray-400 leading-relaxed">Safety first. Securely store your blood type, severe allergies, chronic conditions, and a 1-tap emergency contact for first responders.</p>
+                    </div>
 
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">🔒</div>
+                        <h3 class="text-xl font-semibold">Privacy First</h3>
+                        <p class="text-gray-400 leading-relaxed">Your health data never leaves your control. Securely authenticated via Firebase with instant, permanent data deletion options.</p>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="container mx-auto px-6 py-24 max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            <div class="space-y-6">
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold text-white">How does Swasthya Health read PDF lab reports?</h3>
+                    <p class="text-gray-400 leading-relaxed">Upload any standard pathology PDF report and Swasthya Health automatically extracts and graphs key biomarkers such as Hemoglobin, TSH, and Cholesterol without manual typing.</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold text-white">Can I manage health records for my parents and children?</h3>
+                    <p class="text-gray-400 leading-relaxed">Yes. You can create and manage up to 5 separate family health and medical profiles under a single account, keeping everyone's lab reports, vitals, and medications organized.</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold text-white">Do I need a smartwatch to track heart rate and daily activity?</h3>
+                    <p class="text-gray-400 leading-relaxed">No. Swasthya Health reads daily steps and sleep cycles via Android Health Connect and measures resting heart rate directly through your phone's rear camera.</p>
+                </div>
+                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
+                    <h3 class="text-lg font-semibold text-white">Is my medical data private and deletable?</h3>
+                    <p class="text-gray-400 leading-relaxed">Yes. All data is encrypted in transit, stored securely under your authenticated Firebase account, never sold to third parties, and can be permanently deleted upon request.</p>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Legal & Footer -->
-    <footer id="footer" class="container mx-auto px-6 py-12 mt-12 border-t border-slate-800 text-sm text-gray-500">
+    <footer id="footer" class="container mx-auto px-6 py-12 border-t border-slate-800 text-sm text-gray-500 space-y-6">
+        <p class="text-xs text-gray-500 leading-relaxed max-w-4xl">
+            <strong class="text-gray-400">Medical Disclaimer:</strong> Swasthya Health is a personal wellness tracking and health-record organization app. It is not a medical device and does not diagnose, treat, cure, or prevent any disease. Always consult a qualified healthcare professional for medical advice.
+        </p>
         <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-            <p>&copy; 2026 Swasthya Health. All rights reserved.</p>
-            
+            <p>© 2026 Swasthya Health. All rights reserved.</p>
             <div class="flex space-x-6">
                 <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
                 <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
