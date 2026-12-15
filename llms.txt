@@ -6,6 +6,8 @@
 - [Home](https://swasthyahealthapp.com/): Overview of Swasthya Health v2.5, Android download link, features, and FAQs.
 - [AI PDF Lab Report Analyzer](https://swasthyahealthapp.com/lab-report-analyzer.html): Automated extraction and multi-month trend graphing for blood test PDFs including CBC (Hemoglobin), Thyroid Profile (TSH), Lipid Profile (Cholesterol), and metabolic panels.
 - [Family Health & Medical Record Tracker](https://swasthyahealthapp.com/family-health-records.html): Manage up to 5 family profiles (parents, spouse, children) with 1-tap English/Hindi switching, morning/afternoon/evening medication tracking, Quick Status logging, and Emergency Medical ID.
+- [Health Guides Hub](https://swasthyahealthapp.com/guides.html): Preventive health education library aligned with ICMR-NIN and WHO Asia-Pacific guidelines.
+- [Why BMI 23 Matters in India](https://swasthyahealthapp.com/guides/bmi-guide-india.html): Indian BMI cutoffs (23.0 overweight, 25.0 obese), waist circumference benchmarks, and interactive Indian BMI checker.
 
 ## Legal & Privacy
 - [Privacy Policy](https://swasthyahealthapp.com/privacy.html): Covers Google Health Connect Limited Use compliance, HTTPS/TLS encryption, Firebase storage, data retention, and permanent account deletion.
