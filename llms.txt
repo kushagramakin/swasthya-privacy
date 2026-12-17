@@ -10,6 +10,7 @@
 - [Why BMI 23 Matters in India](https://swasthyahealthapp.com/guides/bmi-guide-india.html): Indian BMI cutoffs (23.0 overweight, 25.0 obese), waist circumference benchmarks, and interactive Indian BMI checker.
 - [Annual Preventive Blood Tests in India](https://swasthyahealthapp.com/guides/preventive-blood-tests-india.html): Overview of 5 essential routine blood panels (CBC, HbA1c & Fasting Sugar, Lipid Profile, TSH, Vitamin D & B12), fasting preparation tips, and an age-based checkup planner.
 - [How to Read Key Lab Parameters](https://swasthyahealthapp.com/guides/understanding-lab-parameters.html): Plain-English breakdown of Hemoglobin, TSH, HbA1c, and Lipid Profile markers with an interactive Single Snapshot vs. 12-Month Trend explorer.
+- [Managing Your Parents' Medical History](https://swasthyahealthapp.com/guides/parents-health-records-guide.html): Caregiver guide and interactive readiness checklist for organizing parents' lab PDFs, daily prescriptions, Emergency Medical IDs, and Hindi accessibility outside WhatsApp.
 
 ## Legal & Privacy
 - [Privacy Policy](https://swasthyahealthapp.com/privacy.html): Covers Google Health Connect Limited Use compliance, HTTPS/TLS encryption, Firebase storage, data retention, and permanent account deletion.
