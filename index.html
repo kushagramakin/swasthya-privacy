@@ -7,29 +7,20 @@
     <title>Swasthya Health | AI Lab Report Analyzer & Family Health App</title>
     <meta name="description" content="Upload PDF lab reports to track Hemoglobin, TSH & Cholesterol, forecast health trends with AI, sync Health Connect vitals, and manage up to 5 family profiles in English & Hindi." />
     <link rel="canonical" href="https://swasthyahealthapp.com/" />
-
-    <!-- Search & Mobile Favicons -->
-    <link rel="icon" href="/favicon.ico" sizes="48x48">
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23059669'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='56' font-family='sans-serif' font-weight='bold'>S</text></svg>" />
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Swasthya Health" />
-    <meta property="og:locale" content="en_IN" />
     <meta property="og:url" content="https://swasthyahealthapp.com/" />
     <meta property="og:title" content="Swasthya Health | AI Lab Report Analyzer & Family Health App" />
     <meta property="og:description" content="Unify PDF lab reports, AI biomarker forecasting, Android Health Connect steps & sleep, medication tracking, and family medical records in English & Hindi." />
-    <meta property="og:image" content="https://swasthyahealthapp.com/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Swasthya Health Android App showing AI lab report parsing and bilingual English/Hindi family health tracking" />
+    <meta property="og:image" content="https://swasthyahealthapp.com/screenshot.png" />
 
-    <!-- Twitter / X Card -->
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Swasthya Health | AI Lab Report Analyzer & Family Health App" />
     <meta name="twitter:description" content="Unify PDF lab reports, AI biomarker forecasting, Android Health Connect sync, and up to 5 family health profiles." />
-    <meta name="twitter:image" content="https://swasthyahealthapp.com/og-image.png" />
+    <meta name="twitter:image" content="https://swasthyahealthapp.com/screenshot.png" />
 
     <!-- Structured Data for Google & AI Search -->
     <script type="application/ld+json">
@@ -37,46 +28,22 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Organization",
-          "name": "Swasthya Health",
-          "url": "https://swasthyahealthapp.com/",
-          "logo": "https://swasthyahealthapp.com/logo-512.png",
-          "email": "support@swasthyahealthapp.com",
-          "areaServed": "IN",
-          "founder": {
-            "@type": "Person",
-            "name": "Kushagra Makin"
-          },
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "contactType": "customer support",
-            "email": "support@swasthyahealthapp.com",
-            "availableLanguage": ["en", "hi"]
-          },
-          "sameAs": [
-            "https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth"
-          ]
-        },
-        {
-          "@type": "WebSite",
-          "name": "Swasthya Health",
-          "url": "https://swasthyahealthapp.com/",
-          "inLanguage": "en",
-          "description": "Personal and family health Android app supporting English and Hindi inside the app for automated PDF lab report parsing, 3-month AI biomarker forecasting, Quick Status logging, Android Health Connect syncing, optical heart rate monitoring, and medication tracking."
-        },
-        {
-          "@type": "MobileApplication",
-          "name": "Swasthya Health",
-          "operatingSystem": "ANDROID",
-          "applicationCategory": "HealthApplication",
-          "downloadUrl": "https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth",
-          "inLanguage": ["en", "hi"],
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR"
-          }
-        },
+        "@type": "Organization",
+        "name": "Swasthya Health",
+        "url": "https://swasthyahealthapp.com/",
+        "logo": "https://swasthyahealthapp.com/screenshot.png",
+        "email": "swasth.support@gmail.com",
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Swasthya Health",
+        "url": "https://swasthyahealthapp.com/",
+        "inLanguage": ["en", "hi"],
+        "description": "Bilingual (English & Hindi) personal and family health app for automated PDF lab report parsing, 3-month AI biomarker forecasting, Quick Status logging, Android Health Connect syncing, optical heart rate monitoring, and medication tracking."
+      },
         {
           "@type": "FAQPage",
           "mainEntity": [
@@ -114,10 +81,10 @@
             },
             {
               "@type": "Question",
-              "name": "Is my medical data private, how are PDFs processed, and can I delete everything?",
+              "name": "Is my medical data private and deletable?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Your health data is encrypted in transit, isolated under your authenticated Firebase account, and not sold to third parties. Uploaded PDF lab reports are parsed through our encrypted backend and AI extraction service solely to extract your biomarkers into your dashboard. See our Privacy Policy for full details on storage and permanent account and data deletion."
+                "text": "Yes. All data is encrypted in transit, stored securely under your authenticated Firebase account, never sold to third parties, and supports full permanent account and data deletion."
               }
             }
           ]
@@ -135,14 +102,13 @@
     <nav class="container mx-auto px-6 py-6 flex flex-wrap justify-between items-center gap-4">
         <a href="/" class="text-2xl font-bold tracking-tight">Swasthya Health<span class="text-primary">.</span></a>
         <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-gray-300">
-            <a href="/lab-report-analyzer.html" class="hover:text-white transition">Lab Analyzer</a>
-            <a href="/family-health-records.html" class="hover:text-white transition">Family Tracker</a>
-            <a href="/guides.html" class="hover:text-white transition">Health Guides</a>
-            <a href="/about.html" class="hover:text-white transition">About</a>
+            <a href="lab-report-analyzer.html" class="hover:text-white transition">Lab Analyzer</a>
+            <a href="family-health-records.html" class="hover:text-white transition">Family Tracker</a>
+            <a href="guides.html" class="hover:text-white transition">Health Guides</a>
             <a href="#features" class="hover:text-white transition">Features</a>
             <a href="#faq" class="hover:text-white transition">FAQ</a>
-            <a href="/privacy.html" class="hover:text-white transition">Privacy</a>
-            <a href="mailto:support@swasthyahealthapp.com" class="hover:text-white transition">Support</a>
+            <a href="privacy.html" class="hover:text-white transition">Privacy</a>
+            <a href="mailto:swasth.support@gmail.com" class="hover:text-white transition">Support</a>
         </div>
     </nav>
 
@@ -150,7 +116,6 @@
         <!-- Hero Section -->
         <section class="container mx-auto px-6 py-16 md:py-28 flex flex-col-reverse md:flex-row items-center gap-12">
             <div class="flex-1 space-y-8 text-center md:text-left">
-                <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Android App · AI Lab Report Analyzer & Family Health Tracker</p>
                 <h1 class="text-5xl md:text-7xl font-bold leading-tight tracking-tight">
                     Your body's data, <br>
                     <span class="gradient-text">beautifully unified.</span>
@@ -161,7 +126,7 @@
 
                 <!-- Download / QR Section -->
                 <div class="flex flex-col sm:flex-row items-center gap-6 pt-4 justify-center md:justify-start">
-                    <a href="https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth&referrer=utm_source%3Dwebsite%26utm_medium%3Dhomepage_hero%26utm_campaign%3Dorganic_site" target="_blank" rel="noopener noreferrer" class="hover:scale-[1.02] transition-transform active:scale-95 shrink-0">
+                    <a href="https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth" target="_blank" rel="noopener noreferrer" class="hover:scale-[1.02] transition-transform active:scale-95 shrink-0">
                         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Swasthya Health on Google Play" width="215" height="83" class="h-16 w-auto">
                     </a>
 
@@ -169,11 +134,11 @@
 
                     <div class="flex items-center gap-4">
                         <div class="bg-white p-1.5 rounded-xl shadow-lg flex-shrink-0">
-                            <img src="/qr-playstore.png" alt="QR Code to download Swasthya Health on Android" width="56" height="56" loading="lazy" class="w-14 h-14 rounded-md">
+                            <img src="qr-playstore.png" alt="QR Code to download Swasthya Health on Android" width="56" height="56" loading="lazy" class="w-14 h-14 rounded-md">
                         </div>
                         <div class="space-y-0.5 text-left">
                             <p class="text-xs font-bold text-gray-300 uppercase tracking-widest">Or Scan QR</p>
-                            <p class="text-[10px] text-gray-400 font-medium">Android 8.0+</p>
+                            <p class="text-[10px] text-gray-500 font-medium">Android 8.0+</p>
                         </div>
                     </div>
                 </div>
@@ -183,7 +148,7 @@
             <div class="flex-1 w-full flex justify-center relative">
                 <div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full w-3/4 h-3/4 mx-auto top-1/2 -translate-y-1/2"></div>
                 <div class="relative z-10 rounded-[2.5rem] shadow-2xl overflow-hidden border-[6px] border-slate-800 max-w-[280px] w-full hover:scale-[1.02] transition-transform duration-500 bg-white float-slow">
-                    <img src="/screenshot.webp" alt="Swasthya Health Android App Dashboard showing vitals and biomarkers" width="560" height="1131" fetchpriority="high" class="w-full h-auto block">
+                    <img src="screenshot.webp" alt="Swasthya Health Android App Dashboard showing vitals and biomarkers" width="560" height="1131" fetchpriority="high" class="w-full h-auto block">
                 </div>
             </div>
         </section>
@@ -207,26 +172,6 @@
                         <h2 class="text-lg font-semibold text-white">1-Tap Quick Status Logging</h2>
                         <p class="text-sm text-gray-400 leading-relaxed">Log your daily check-in (Active, Hydration, or Stable) in seconds from the Quick Status Menu to pair daily lifestyle context with your vitals.</p>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- App Preview Strip -->
-        <section class="container mx-auto px-6 pb-16">
-            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-4 text-center">
-                    <div class="rounded-[2.5rem] overflow-hidden border-[6px] border-slate-800 max-w-[280px] mx-auto bg-white">
-                        <img src="/screenshot-pdf.webp" alt="Swasthya Health PDF lab report parser extracting Hemoglobin, TSH, and Cholesterol" width="560" height="1131" loading="lazy" class="w-full h-auto block">
-                    </div>
-                    <h2 class="text-lg font-semibold text-white">Zero-Typing PDF Lab Extraction</h2>
-                    <p class="text-sm text-gray-400 leading-relaxed">Upload pathology PDFs to extract and chart key biomarkers automatically.</p>
-                </div>
-                <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-4 text-center">
-                    <div class="rounded-[2.5rem] overflow-hidden border-[6px] border-slate-800 max-w-[280px] mx-auto bg-white">
-                        <img src="/screenshot-hindi.webp" alt="Swasthya Health dashboard switched to Hindi for parents and elders" width="560" height="1131" loading="lazy" class="w-full h-auto block">
-                    </div>
-                    <h2 class="text-lg font-semibold text-white">Designed for English & Hindi Readers</h2>
-                    <p class="text-sm text-gray-400 leading-relaxed">One tap switches labels and daily vitals between English and Hindi.</p>
                 </div>
             </div>
         </section>
@@ -256,7 +201,7 @@
                         <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">📄</div>
                         <h3 class="text-xl font-semibold">Automated Report Parsing</h3>
                         <p class="text-gray-400 leading-relaxed">Upload PDF lab reports to instantly extract and graph key biomarkers like Hemoglobin, TSH, and Cholesterol without manual typing.</p>
-                        <a href="/lab-report-analyzer.html" class="inline-block text-sm font-medium text-emerald-400 hover:text-emerald-300 transition">Explore PDF Lab Analyzer →</a>
+                        <a href="lab-report-analyzer.html" class="inline-block text-sm font-medium text-emerald-400 hover:text-emerald-300 transition">Explore PDF Lab Analyzer →</a>
                     </div>
 
                     <div class="space-y-4">
@@ -269,7 +214,7 @@
                         <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center text-2xl" aria-hidden="true">👨‍👩‍👧‍👦</div>
                         <h3 class="text-xl font-semibold">Family Management</h3>
                         <p class="text-gray-400 leading-relaxed">Care for your loved ones. Create and manage up to 5 separate health and medical profiles for your parents or children under a single account.</p>
-                        <a href="/family-health-records.html" class="inline-block text-sm font-medium text-emerald-400 hover:text-emerald-300 transition">Explore Family Health Tracker →</a>
+                        <a href="family-health-records.html" class="inline-block text-sm font-medium text-emerald-400 hover:text-emerald-300 transition">Explore Family Health Tracker →</a>
                     </div>
 
                     <div class="space-y-4">
@@ -320,28 +265,27 @@
                     <p class="text-gray-400 leading-relaxed">No. Swasthya Health reads daily steps and sleep cycles via Android Health Connect and measures resting heart rate directly through your phone's rear camera.</p>
                 </div>
                 <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
-                    <h3 class="text-lg font-semibold text-white">Is my medical data private, how are PDFs processed, and can I delete everything?</h3>
-                    <p class="text-gray-400 leading-relaxed">Yes. Your health data is encrypted in transit, isolated under your authenticated Firebase account, and not sold to third parties. Uploaded PDF lab reports are parsed through our encrypted backend and AI extraction service solely to extract your biomarkers into your dashboard. See our <a href="/privacy.html" class="text-emerald-400 hover:text-emerald-300 transition">Privacy Policy</a> for full details on storage and permanent account and data deletion.</p>
+                    <h3 class="text-lg font-semibold text-white">Is my medical data private and deletable?</h3>
+                    <p class="text-gray-400 leading-relaxed">Yes. All data is encrypted in transit, stored securely under your authenticated Firebase account, never sold to third parties, and can be permanently deleted upon request.</p>
                 </div>
             </div>
         </section>
     </main>
 
     <!-- Legal & Footer -->
-    <footer id="footer" class="container mx-auto px-6 py-12 border-t border-slate-800 text-sm text-gray-400 space-y-6">
-        <p class="text-xs text-gray-400 leading-relaxed max-w-4xl">
-            <strong class="text-gray-300">Medical Disclaimer:</strong> Swasthya Health is a personal wellness tracking and health-record organization app. It is not a medical device and does not diagnose, treat, cure, or prevent any disease. Always consult a qualified healthcare professional for medical advice.
+    <footer id="footer" class="container mx-auto px-6 py-12 border-t border-slate-800 text-sm text-gray-500 space-y-6">
+        <p class="text-xs text-gray-500 leading-relaxed max-w-4xl">
+            <strong class="text-gray-400">Medical Disclaimer:</strong> Swasthya Health is a personal wellness tracking and health-record organization app. It is not a medical device and does not diagnose, treat, cure, or prevent any disease. Always consult a qualified healthcare professional for medical advice.
         </p>
         <div class="flex flex-col md:flex-row justify-between items-center gap-6">
             <p>© 2026 Swasthya Health. All rights reserved.</p>
             <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
-                <a href="/about.html" class="hover:text-white transition">About</a>
-                <a href="/lab-report-analyzer.html" class="hover:text-white transition">Lab Report Analyzer</a>
-                <a href="/family-health-records.html" class="hover:text-white transition">Family Health Tracker</a>
-                <a href="/guides.html" class="hover:text-white transition">Health Guides</a>
-                <a href="/privacy.html" class="hover:text-white transition">Privacy Policy</a>
-                <a href="/terms.html" class="hover:text-white transition">Terms of Service</a>
-                <a href="mailto:support@swasthyahealthapp.com" class="hover:text-white transition">Contact Us</a>
+                <a href="lab-report-analyzer.html" class="hover:text-white transition">Lab Report Analyzer</a>
+                <a href="family-health-records.html" class="hover:text-white transition">Family Health Tracker</a>
+                <a href="guides.html" class="hover:text-white transition">Health Guides</a>
+                <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+                <a href="mailto:swasth.support@gmail.com" class="hover:text-white transition">Contact Us</a>
             </div>
         </div>
     </footer>
