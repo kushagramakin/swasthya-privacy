@@ -1,11 +1,16 @@
 # Swasthya Health
 
-> Swasthya Health (v2.5) is a private, bilingual (English & Hindi) Android health and family wellness tracking app designed for Indian households. It unifies automated PDF lab report parsing, 3-month AI biomarker forecasting, Android Health Connect syncing, optical camera heart rate measurement, medication schedules, and up to 5 separate family health profiles under one account.
+> Swasthya Health (v2.5) is a private, bilingual (English & Hindi) Android personal and family wellness tracking app designed for Indian households. It unifies automated PDF lab report parsing, 3-month AI biomarker forecasting, Android Health Connect syncing, optical camera heart rate measurement, medication schedules, Quick Status logging, and up to 5 separate family health profiles under one account.
+
+Swasthya Health is an independent wellness tracking and health-record organization app built by Kushagra Makin (Android 8.0+, package ID: `com.swasthindia.swasthyahealth`). It is not a medical device and does not diagnose, treat, cure, or prevent any disease.
 
 ## Core Pages
-- [Home](https://swasthyahealthapp.com/): Overview of Swasthya Health v2.5, Android download link, features, and FAQs.
+- [Home](https://swasthyahealthapp.com/): Overview of Swasthya Health v2.5 (1-tap English/Hindi toggle, Quick Status logging), Android download link, features, and FAQs.
+- [About Swasthya Health](https://swasthyahealthapp.com/about.html): Creator identity, mission for Indian families, medical disclaimer, and data-handling transparency.
 - [AI PDF Lab Report Analyzer](https://swasthyahealthapp.com/lab-report-analyzer.html): Automated extraction and multi-month trend graphing for blood test PDFs including CBC (Hemoglobin), Thyroid Profile (TSH), Lipid Profile (Cholesterol), and metabolic panels.
 - [Family Health & Medical Record Tracker](https://swasthyahealthapp.com/family-health-records.html): Manage up to 5 family profiles (parents, spouse, children) with 1-tap English/Hindi switching, morning/afternoon/evening medication tracking, Quick Status logging, and Emergency Medical ID.
+
+## Health Guides
 - [Health Guides Hub](https://swasthyahealthapp.com/guides.html): Preventive health education library aligned with ICMR-NIN and WHO Asia-Pacific guidelines.
 - [Why BMI 23 Matters in India](https://swasthyahealthapp.com/guides/bmi-guide-india.html): Indian BMI cutoffs (23.0 overweight, 25.0 obese), waist circumference benchmarks, and interactive Indian BMI checker.
 - [Annual Preventive Blood Tests in India](https://swasthyahealthapp.com/guides/preventive-blood-tests-india.html): Overview of 5 essential routine blood panels (CBC, HbA1c & Fasting Sugar, Lipid Profile, TSH, Vitamin D & B12), fasting preparation tips, and an age-based checkup planner.
@@ -13,11 +18,12 @@
 - [Managing Your Parents' Medical History](https://swasthyahealthapp.com/guides/parents-health-records-guide.html): Caregiver guide and interactive readiness checklist for organizing parents' lab PDFs, daily prescriptions, Emergency Medical IDs, and Hindi accessibility outside WhatsApp.
 
 ## Legal & Privacy
-- [Privacy Policy](https://swasthyahealthapp.com/privacy.html): Covers Google Health Connect Limited Use compliance, HTTPS/TLS encryption, Firebase storage, data retention, and permanent account deletion.
-- [Terms of Service](https://swasthyahealthapp.com/terms.html): Acceptable use, account responsibility, and medical disclaimer.
+- [Privacy Policy](https://swasthyahealthapp.com/privacy.html): Covers Google Health Connect Limited Use compliance, AI PDF lab report processing, HTTPS/TLS and Firebase encryption, DPDP Act 2023 user rights, data retention, and permanent account deletion.
+- [Account & Data Deletion](https://swasthyahealthapp.com/privacy.html#data-deletion): Steps to permanently delete a Swasthya Health account and all associated family health records.
+- [Terms of Service](https://swasthyahealthapp.com/terms.html): Acceptable use, AI-assisted PDF parsing verification notice, account responsibility, and medical disclaimer.
 
 ## Download & Support
 - Google Play Store: https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth
 - Platform: Android 8.0+
 - Languages: English, Hindi
-- Support: swasth.support@gmail.com
+- Support & Grievance Email: support@swasthyahealthapp.com
