@@ -4,15 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI PDF Lab Report Analyzer App for Android | Swasthya Health</title>
-    <meta name="description" content="Upload blood test PDF reports to automatically extract Hemoglobin, TSH, Lipid Profile & HbA1c, visualize multi-month trends, and view 3-month AI biomarker forecasts." />
+    <meta name="description" content="Upload blood test PDF reports to automatically extract Hemoglobin, TSH, Lipid Profile &amp; HbA1c, visualize multi-month trends, and view 3-month AI biomarker forecasts." />
     <link rel="canonical" href="https://swasthyahealthapp.com/lab-report-analyzer.html" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23059669'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='56' font-family='sans-serif' font-weight='bold'>S</text></svg>" />
 
+    <!-- Search & Mobile Favicons -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Swasthya Health" />
+    <meta property="og:locale" content="en_IN" />
     <meta property="og:url" content="https://swasthyahealthapp.com/lab-report-analyzer.html" />
     <meta property="og:title" content="AI PDF Lab Report Analyzer App for Android | Swasthya Health" />
     <meta property="og:description" content="Stop digging through WhatsApp PDFs. Extract Hemoglobin, TSH, and Cholesterol from blood test reports into clean trend graphs in seconds." />
-    <meta property="og:image" content="https://swasthyahealthapp.com/screenshot.png" />
+    <meta property="og:image" content="https://swasthyahealthapp.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Swasthya Health Android App showing AI lab report parsing and bilingual English/Hindi family health tracking" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI PDF Lab Report Analyzer App for Android | Swasthya Health" />
+    <meta name="twitter:description" content="Extract Hemoglobin, TSH, and Cholesterol from blood test PDFs into clean multi-month trend graphs on Android." />
+    <meta name="twitter:image" content="https://swasthyahealthapp.com/og-image.png" />
 
     <script type="application/ld+json">
     {
@@ -45,17 +61,16 @@
         },
         {
           "@type": "Question",
-          "name": "Are my uploaded PDF medical reports shared with third parties?",
+          "name": "How are uploaded PDF medical reports processed and kept private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Uploaded PDFs are encrypted in transit, processed securely solely to populate your personal dashboard, stored under your authenticated Firebase account, and never sold or shared with advertisers."
+            "text": "Uploaded PDFs are encrypted in transit, parsed through our encrypted backend and AI extraction service solely to populate your personal dashboard, isolated under your authenticated Firebase account, and never sold or shared with advertisers or data brokers. See our Privacy Policy for full details on AI PDF processing and permanent data deletion."
           }
         }
       ]
     }
     </script>
 
-    <link rel="preload" as="image" href="/screenshot.webp" fetchpriority="high">
     <link rel="stylesheet" href="/styles.css">
 </head>
 <body class="bg-dark text-white selection:bg-primary selection:text-white">
@@ -67,7 +82,9 @@
             <a href="/lab-report-analyzer.html" class="text-emerald-400 font-semibold">Lab Analyzer</a>
             <a href="/family-health-records.html" class="hover:text-white transition">Family Tracker</a>
             <a href="/guides.html" class="hover:text-white transition">Health Guides</a>
+            <a href="/about.html" class="hover:text-white transition">About</a>
             <a href="/privacy.html" class="hover:text-white transition">Privacy</a>
+            <a href="mailto:support@swasthyahealthapp.com" class="hover:text-white transition">Support</a>
         </div>
     </nav>
 
@@ -82,7 +99,7 @@
                 Stop scrolling through WhatsApp forwards and email attachments before a doctor visit. Upload your blood test PDFs to Swasthya Health to extract key biomarkers automatically, graph multi-month trends, and view 3-month AI wellness forecasts.
             </p>
             <div class="pt-2">
-                <a href="https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-[1.02] transition-transform">
+                <a href="https://play.google.com/store/apps/details?id=com.swasthindia.swasthyahealth&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfeature_page%26utm_campaign%3Dlab_report_analyzer" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-[1.02] transition-transform">
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Download Swasthya Health PDF Lab Analyzer on Google Play" width="215" height="83" class="h-16 w-auto">
                 </a>
             </div>
@@ -104,7 +121,7 @@
                 </div>
                 <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-3">
                     <span class="text-emerald-400 font-bold text-sm">STEP 03</span>
-                    <h3 class="text-lg font-semibold">Track Trends & Forecasts</h3>
+                    <h3 class="text-lg font-semibold">Track Trends &amp; Forecasts</h3>
                     <p class="text-sm text-gray-400 leading-relaxed">Compare results against age-stratified standard clinical baselines (aligned with WHO and ICMR reference frameworks) and view 3-month predictive trend lines.</p>
                 </div>
             </div>
@@ -112,7 +129,7 @@
 
         <!-- Biomarkers Tracked -->
         <section class="bg-slate-900/70 border border-slate-800 rounded-2xl p-8 space-y-6">
-            <h2 class="text-2xl font-bold">Key Biomarkers You Can Organize & Graph</h2>
+            <h2 class="text-2xl font-bold">Key Biomarkers You Can Organize &amp; Graph</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-gray-300">
                 <div class="p-4 bg-dark/60 rounded-xl border border-slate-800">
                     <strong class="text-white block mb-1">Complete Blood Count (CBC)</strong>
@@ -127,7 +144,7 @@
                     Visualize Total Cholesterol, LDL, HDL, and Triglyceride trajectories.
                 </div>
                 <div class="p-4 bg-dark/60 rounded-xl border border-slate-800">
-                    <strong class="text-white block mb-1">Metabolic & Routine Panels</strong>
+                    <strong class="text-white block mb-1">Metabolic &amp; Routine Panels</strong>
                     Pair fasting glucose, HbA1c, and vitamin levels alongside daily steps and sleep from Health Connect.
                 </div>
             </div>
@@ -150,25 +167,27 @@
                     <p class="text-gray-400 text-sm leading-relaxed">Using your historical extracted biomarkers and lifestyle telemetry, Swasthya Health plots an indicative 3-month trajectory line to help you visualize where key wellness metrics are heading.</p>
                 </div>
                 <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-2">
-                    <h3 class="text-lg font-semibold">Are my uploaded PDF medical reports shared with third parties?</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">No. Uploaded PDFs are encrypted in transit, processed securely solely to populate your personal dashboard, stored under your authenticated Firebase account, and never sold or shared with advertisers.</p>
+                    <h3 class="text-lg font-semibold">How are uploaded PDF medical reports processed and kept private?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Uploaded PDFs are encrypted in transit, parsed through our encrypted backend and AI extraction service solely to populate your personal dashboard, isolated under your authenticated Firebase account, and never sold or shared with advertisers or data brokers. See our <a href="/privacy.html#ai-pdf-processing" class="text-emerald-400 hover:text-emerald-300 transition">Privacy Policy</a> for full details on AI PDF processing and permanent data deletion.</p>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="container mx-auto px-6 py-12 border-t border-slate-800 text-sm text-gray-500 space-y-6">
-        <p class="text-xs text-gray-500 leading-relaxed max-w-4xl">
-            <strong class="text-gray-400">Medical Disclaimer:</strong> Swasthya Health is an automated lab report organizer and wellness tracker. Extracted values and trend lines are for informational tracking only and do not constitute medical diagnosis or clinical advice. Reference ranges vary by pathology lab; always review reports with a qualified physician.
+    <footer class="container mx-auto px-6 py-12 border-t border-slate-800 text-sm text-gray-400 space-y-6">
+        <p class="text-xs text-gray-400 leading-relaxed max-w-4xl">
+            <strong class="text-gray-300">Medical Disclaimer:</strong> Swasthya Health is an automated lab report organizer and wellness tracker. Extracted values and trend lines are for informational tracking only and do not constitute medical diagnosis or clinical advice. Reference ranges vary by pathology lab; always review reports with a qualified physician.
         </p>
         <div class="flex flex-col md:flex-row justify-between items-center gap-6">
             <p>© 2026 Swasthya Health. All rights reserved.</p>
             <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
                 <a href="/" class="hover:text-white transition">Home</a>
-                <a href="family-health-records.html" class="hover:text-white transition">Family Health Tracker</a>
+                <a href="/about.html" class="hover:text-white transition">About</a>
+                <a href="/family-health-records.html" class="hover:text-white transition">Family Health Tracker</a>
                 <a href="/guides.html" class="hover:text-white transition">Health Guides</a>
-                <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
-                <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+                <a href="/privacy.html" class="hover:text-white transition">Privacy Policy</a>
+                <a href="/terms.html" class="hover:text-white transition">Terms of Service</a>
+                <a href="mailto:support@swasthyahealthapp.com" class="hover:text-white transition">Contact Us</a>
             </div>
         </div>
     </footer>
