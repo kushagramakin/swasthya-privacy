@@ -32,30 +32,24 @@
     <meta name="twitter:description" content="Swasthya Health Privacy Policy, AI PDF processing disclosure, and account deletion instructions." />
     <meta name="twitter:image" content="https://swasthyahealthapp.com/og-image.png" />
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { sans: ['Inter', 'sans-serif'] },
-                    colors: { primary: '#059669', dark: '#0f172a' }
-                }
-            }
-        }
-    </script>
-    <style>body { font-family: 'Inter', sans-serif; }</style>
+    <script>(function(){try{if(localStorage.getItem('swasthya-theme')==='light'){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
+    <script src="/theme.js" defer></script>
+    <link rel="stylesheet" href="/styles.css">
 </head>
-<body class="bg-dark text-white selection:bg-primary selection:text-white">
+<body class="bg-dark text-white">
 
     <nav class="container mx-auto px-6 py-6 border-b border-slate-800 flex flex-wrap justify-between items-center gap-4">
         <a href="/" class="text-sm font-medium text-gray-400 hover:text-white transition flex items-center gap-2">
             ← Back to Home
         </a>
-        <div class="flex flex-wrap gap-6 text-sm font-medium text-gray-400">
+        <div class="flex flex-wrap items-center gap-6 text-sm font-medium text-gray-400">
             <a href="/about.html" class="hover:text-white transition">About</a>
             <a href="/guides.html" class="hover:text-white transition">Health Guides</a>
             <a href="/terms.html" class="hover:text-white transition">Terms of Service</a>
+            <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Switch to light theme" title="Switch to light theme" aria-pressed="false">
+                <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </button>
         </div>
     </nav>
 
@@ -63,7 +57,7 @@
         <h1 class="text-4xl font-bold mb-4">Privacy Policy for Swasthya Health</h1>
         <p class="text-gray-400 mb-12">Last updated: December 19, 2026</p>
 
-        <div class="space-y-8 text-gray-300 leading-relaxed text-sm sm:text-base">
+        <div class="space-y-8 text-gray-300 leading-relaxed text-sm">
 
             <section>
                 <h2 class="text-2xl font-semibold text-white mb-4">1. Information We Collect</h2>
@@ -71,30 +65,30 @@
             </section>
 
             <section>
-                <h2 class="text-2xl font-semibold text-white mb-4">2. How We Use &amp; Share Your Information</h2>
-                <p class="mb-3">Your data is strictly used to provide core app functionality, extract biomarkers from uploaded health records via our encrypted backend processing pipeline, and maintain your personal and family health dashboards. <strong>We do not sell, rent, or disclose your personal or health data to advertisers, marketers, or data brokers.</strong> Information is processed only through essential cloud infrastructure and AI extraction providers (Firebase / Google Cloud and Google Gemini API) solely to deliver the features you request.</p>
+                <h2 class="text-2xl font-semibold text-white mb-4">2. How We Use & Share Your Information</h2>
+                <p class="mb-4">Your data is strictly used to provide core app functionality, extract biomarkers from uploaded health records via our encrypted backend processing pipeline, and maintain your personal and family health dashboards. <strong>We do not sell, rent, or disclose your personal or health data to advertisers, marketers, or data brokers.</strong> Information is processed only through essential cloud infrastructure and AI extraction providers (Firebase / Google Cloud and Google Gemini API) solely to deliver the features you request.</p>
                 <p><strong>Google Health Connect Compliance:</strong> Swasthya Health’s use and transfer to any other app of information received from Health Connect will adhere to the Health Connect Permissions policy, including the <em>Limited Use</em> requirements. We do not and will not sell, transfer, or use Health Connect data for third-party advertising, data brokers, or credit scoring.</p>
             </section>
 
             <section id="ai-pdf-processing">
                 <h2 class="text-2xl font-semibold text-white mb-4">3. AI PDF Lab Report Processing</h2>
-                <p class="mb-3">When you upload a pathology lab report in Swasthya Health, it is processed strictly to organize your biomarker trends inside your dashboard:</p>
-                <ul class="list-disc list-inside space-y-2 text-gray-300">
-                    <li><strong>File Types &amp; Extracted Fields:</strong> Standard digital PDF lab reports. Our parser extracts structured wellness fields such as test/biomarker names (e.g., Hemoglobin, TSH, Lipid Profile/Cholesterol), numeric values, units, lab reference ranges, and report dates.</li>
+                <p class="mb-4">When you upload a pathology lab report in Swasthya Health, it is processed strictly to organize your biomarker trends inside your dashboard:</p>
+                <ul class="guide-list text-gray-300">
+                    <li><strong>File Types & Extracted Fields:</strong> Standard digital PDF lab reports. Our parser extracts structured wellness fields such as test/biomarker names (e.g., Hemoglobin, TSH, Lipid Profile/Cholesterol), numeric values, units, lab reference ranges, and report dates.</li>
                     <li><strong>Raw PDF Storage:</strong> Uploaded PDF reports are stored securely inside your authenticated Firebase account alongside the extracted biomarker values so you can revisit your historical records, until you delete the report or your account.</li>
                     <li><strong>AI Extraction Service (Google Gemini API):</strong> Our encrypted backend sends uploaded report content to Google’s Gemini API solely to extract structured biomarker values into your app. Processing is governed by Google’s applicable Gemini API terms and data-handling policies.</li>
                 </ul>
             </section>
 
             <section>
-                <h2 class="text-2xl font-semibold text-white mb-4">4. Data Security &amp; Storage</h2>
+                <h2 class="text-2xl font-semibold text-white mb-4">4. Data Security & Storage</h2>
                 <p>All traffic between the Swasthya Health Android app, our backend, Firebase, and the Gemini API is encrypted in transit using standard HTTPS/TLS protocols. Saved account records are isolated under your authenticated Firebase user ID and protected with Google Cloud / Firebase encryption at rest. Primary database region: <strong>asia-south2 (Delhi)</strong>.</p>
             </section>
 
             <section>
                 <h2 class="text-2xl font-semibold text-white mb-4">5. Data Retention Policy</h2>
-                <p class="mb-3">We retain your personal information, uploaded medical records, and health metrics only for as long as necessary to provide you with the Swasthya Health service and fulfill the purposes outlined in this policy:</p>
-                <ul class="list-disc list-inside space-y-2 text-gray-300">
+                <p class="mb-4">We retain your personal information, uploaded medical records, and health metrics only for as long as necessary to provide you with the Swasthya Health service and fulfill the purposes outlined in this policy:</p>
+                <ul class="guide-list text-gray-300">
                     <li><strong>Active Accounts:</strong> Your profile data, extracted vitals, uploaded lab reports, and synced Health Connect records are retained for the duration that your account remains active so you can view longitudinal health trends and historical records.</li>
                     <li><strong>Inactive Accounts:</strong> If your account remains completely inactive for a continuous period of 24 months, we reserve the right to permanently delete your account and purge all associated personal and health data from our servers.</li>
                     <li><strong>Retention After Deletion Request:</strong> When you request account or data deletion, all personal data, health logs, and uploaded files are permanently deleted from our active production databases and cloud storage within <strong>7 business days</strong>, and any residual encrypted system backups are automatically overwritten and purged within <strong>30 days</strong>.</li>
@@ -102,26 +96,26 @@
             </section>
 
             <section id="data-deletion">
-                <h2 class="text-2xl font-semibold text-white mb-4">6. Data Deletion &amp; Account Removal</h2>
-                <p class="mb-3">You have the right to request the complete, permanent deletion of your account and all associated personal and family data stored on our servers at any time. To request account and data deletion, email our support team from your registered email address:</p>
-                <p class="mb-3"><strong class="text-white">Email:</strong> <a href="mailto:support@swasthyahealthapp.com" class="text-primary hover:underline">support@swasthyahealthapp.com</a></p>
+                <h2 class="text-2xl font-semibold text-white mb-4">6. Data Deletion & Account Removal</h2>
+                <p class="mb-4">You have the right to request the complete, permanent deletion of your account and all associated personal and family data stored on our servers at any time. To request account and data deletion, email our support team from your registered email address:</p>
+                <p class="mb-4"><strong class="text-white">Email:</strong> <a href="mailto:support@swasthyahealthapp.com" class="text-emerald-400 hover:text-emerald-300 transition">support@swasthyahealthapp.com</a></p>
                 <p>Please include your account email address and <strong>"Data Deletion Request"</strong> in the subject line. Once verified, our team will permanently delete your Firebase Authentication account, all family profiles, extracted lab metrics, medication and Quick Status logs, and stored files within <strong>7 business days</strong> in accordance with our Data Retention Policy.</p>
             </section>
 
             <section>
                 <h2 class="text-2xl font-semibold text-white mb-4">7. Your Rights Under India’s DPDP Act, 2023</h2>
-                <p class="mb-3">In alignment with India’s Digital Personal Data Protection Act, 2023, you have the right to:</p>
-                <ul class="list-disc list-inside space-y-2 text-gray-300">
+                <p class="mb-4">In alignment with India’s Digital Personal Data Protection Act, 2023, you have the right to:</p>
+                <ul class="guide-list text-gray-300">
                     <li><strong>Access:</strong> Request a summary of the personal data processed under your Swasthya Health account.</li>
-                    <li><strong>Correction &amp; Updating:</strong> Correct, complete, or update inaccurate or outdated personal or profile information.</li>
-                    <li><strong>Erasure &amp; Consent Withdrawal:</strong> Withdraw consent or request permanent deletion of your account and stored health data (note that withdrawing consent will disable features that rely on that data).</li>
-                    <li><strong>Grievance Redressal:</strong> Raise any privacy concern or complaint directly with our Grievance Contact at <a href="mailto:support@swasthyahealthapp.com" class="text-primary hover:underline">support@swasthyahealthapp.com</a>.</li>
+                    <li><strong>Correction & Updating:</strong> Correct, complete, or update inaccurate or outdated personal or profile information.</li>
+                    <li><strong>Erasure & Consent Withdrawal:</strong> Withdraw consent or request permanent deletion of your account and stored health data (note that withdrawing consent will disable features that rely on that data).</li>
+                    <li><strong>Grievance Redressal:</strong> Raise any privacy concern or complaint directly with our Grievance Contact at <a href="mailto:support@swasthyahealthapp.com" class="text-emerald-400 hover:text-emerald-300 transition">support@swasthyahealthapp.com</a>.</li>
                 </ul>
             </section>
 
             <section>
                 <h2 class="text-2xl font-semibold text-white mb-4">8. Contact Us</h2>
-                <p>If you have any questions, concerns, or inquiries regarding this Privacy Policy, our data retention practices, or your data rights, please reach out to our team at <a href="mailto:support@swasthyahealthapp.com" class="text-primary hover:underline">support@swasthyahealthapp.com</a>.</p>
+                <p>If you have any questions, concerns, or inquiries regarding this Privacy Policy, our data retention practices, or your data rights, please reach out to our team at <a href="mailto:support@swasthyahealthapp.com" class="text-emerald-400 hover:text-emerald-300 transition">support@swasthyahealthapp.com</a>.</p>
             </section>
 
             <section>
@@ -132,7 +126,7 @@
         </div>
     </main>
 
-    <footer class="container mx-auto px-6 py-10 border-t border-slate-800 text-sm text-gray-400">
+    <footer class="container mx-auto px-6 py-12 border-t border-slate-800 text-sm text-gray-400">
         <div class="max-w-3xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
             <p>© 2026 Swasthya Health. All rights reserved.</p>
             <div class="flex flex-wrap gap-6">
